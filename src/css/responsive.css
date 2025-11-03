@@ -1,0 +1,15 @@
+@media(max-width: 624px) {
+    .logo .text {
+        font-size: 9.4px;
+    }
+
+    .menu .item {
+        width: 50px;
+        padding: 16px 38px;
+    }
+
+    .menu a {
+        font-size: 9px;
+    }
+
+}
